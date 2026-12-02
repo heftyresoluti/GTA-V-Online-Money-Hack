@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-GTA%20V%20Online%20Money%20Hack-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://p-csx-5.com/gtamoney)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-GTA%20V%20Online%20Money%20Hack-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -58,7 +58,7 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://p-csx-5.com/gtamoney)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
